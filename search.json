@@ -1,24 +1,31 @@
 [
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Earthquake website",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
     "objectID": "report.html",
     "href": "report.html",
     "title": "Earthquake Report",
     "section": "",
-    "text": "In the past 30 days, USGS recorded 491 earthquakes of magnitude 4.5 or greater. The strongest was a magnitude 7.4 near 295 km ESE of Attu Station, Alaska."
+    "text": "In the past 30 days, USGS recorded 498 earthquakes of magnitude 4.5 or greater. The strongest was a magnitude 7.4 near 274 km ESE of Attu Station, Alaska."
   },
   {
     "objectID": "report.html#overview",
     "href": "report.html#overview",
     "title": "Earthquake Report",
     "section": "",
-    "text": "In the past 30 days, USGS recorded 491 earthquakes of magnitude 4.5 or greater. The strongest was a magnitude 7.4 near 295 km ESE of Attu Station, Alaska."
+    "text": "In the past 30 days, USGS recorded 498 earthquakes of magnitude 4.5 or greater. The strongest was a magnitude 7.4 near 274 km ESE of Attu Station, Alaska."
   },
   {
     "objectID": "report.html#top-10-strongest-earthquakes",
     "href": "report.html#top-10-strongest-earthquakes",
     "title": "Earthquake Report",
     "section": "Top 10 Strongest Earthquakes",
-    "text": "Top 10 Strongest Earthquakes\n\n\n\n\n\nDate\nMagnitude\nLocation\n\n\n\n\n2026-11-30\n7.4\n295 km ESE of Attu Station, Alaska\n\n\n2026-11-30\n6.8\n3 km S of Nueva Palestina, Mexico\n\n\n2026-11-21\n6.8\n105 km NE of Lospalos, Timor Leste\n\n\n2026-11-28\n6.7\n62 km NNW of Yelizovo, Russia\n\n\n2026-11-21\n6.7\n13 km NE of Carhuamayo, Peru\n\n\n2026-11-16\n6.6\n149 km WSW of Tual, Indonesia\n\n\n2026-11-23\n6.5\nVanuatu region\n\n\n2026-12-04\n6.4\nFiji region\n\n\n2026-11-24\n6.4\nMauritius - Reunion region\n\n\n2026-12-05\n6.0\nsouthern East Pacific Rise\n\n\n2026-11-30\n6.0\n287 km ESE of Attu Station, Alaska\n\n\n2026-11-18\n6.0\nPacific-Antarctic Ridge"
+    "text": "Top 10 Strongest Earthquakes\n\n\n\n\n\nDate\nMagnitude\nLocation\n\n\n\n\n2026-11-30\n7.4\n274 km ESE of Attu Station, Alaska\n\n\n2026-12-18\n7.1\nEast of Hokkaido, Japan\n\n\n2026-11-30\n6.8\n3 km S of Nueva Palestina, Mexico\n\n\n2026-11-28\n6.7\n62 km NNW of Yelizovo, Russia\n\n\n2026-11-23\n6.5\nVanuatu region\n\n\n2026-12-04\n6.4\nFiji region\n\n\n2026-11-24\n6.4\nMauritius - Reunion region\n\n\n2026-12-05\n6.0\nsouthern East Pacific Rise\n\n\n2026-12-18\n5.9\n76 km SSW of Ende, Indonesia\n\n\n2026-12-09\n5.9\nwestern Indian-Antarctic Ridge\n\n\n2026-11-25\n5.9\nBalleny Islands region"
   },
   {
     "objectID": "report.html#magnitude-distribution",
@@ -33,12 +40,5 @@
     "title": "About",
     "section": "",
     "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Earthquake website",
-    "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
   }
 ]
